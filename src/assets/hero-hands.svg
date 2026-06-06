@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="oklch(0.92 0.03 255)"/>
+      <stop offset="100%" stop-color="oklch(0.85 0.06 45)"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="oklch(0.75 0.12 45)" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="oklch(0.55 0.08 255)" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="56" fill="url(#bg)"/>
+  <ellipse cx="400" cy="350" rx="280" ry="320" fill="url(#warm)"/>
+  <!-- adult hand -->
+  <path d="M180 620 C160 520 200 420 280 380 C320 360 340 400 350 450 C360 500 340 560 320 620 C300 680 260 720 220 740 C200 750 190 720 180 620Z" fill="oklch(0.72 0.06 55)" opacity="0.85"/>
+  <!-- child hand -->
+  <path d="M420 680 C400 640 410 580 450 540 C480 510 520 520 540 560 C560 600 550 650 520 690 C490 730 450 750 420 680Z" fill="oklch(0.82 0.05 55)" opacity="0.9"/>
+  <!-- window light -->
+  <rect x="520" y="120" width="200" height="280" rx="8" fill="oklch(0.95 0.04 85)" opacity="0.5"/>
+  <rect x="540" y="140" width="160" height="240" rx="4" fill="oklch(0.98 0.02 85)" opacity="0.7"/>
+</svg>
